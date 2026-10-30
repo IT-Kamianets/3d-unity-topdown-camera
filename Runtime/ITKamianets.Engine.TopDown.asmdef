@@ -1,0 +1,17 @@
+{
+  "name": "ITKamianets.Engine.TopDown",
+  "rootNamespace": "ITKamianets.Engine.TopDown",
+  "references": [
+    "ITKamianets.Engine.Input",
+    "Unity.InputSystem"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

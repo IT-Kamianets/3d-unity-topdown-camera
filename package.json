@@ -1,0 +1,13 @@
+{
+  "name": "com.itkamianets.3d-unity-topdown-camera",
+  "version": "0.1.0",
+  "displayName": "Unity Top-Down Camera",
+  "description": "A small overhead strategy camera: pan with keys or the screen edge, zoom with the wheel, stay inside the map, and turn a screen point into a point on the ground.",
+  "unity": "6000.6",
+  "license": "MIT",
+  "dependencies": {
+    "com.itkamianets.3d-unity-input": "0.1.0"
+  },
+  "keywords": ["camera", "top-down", "strategy", "engine"],
+  "author": { "name": "IT Kamianets" }
+}
