@@ -52,7 +52,8 @@ namespace ITKamianets.Engine.TopDown
 			var dt = Time.unscaledDeltaTime;
 
 			var pan = input.Player.Map.enabled ? input.Player.Move.ReadValue<Vector2>() : Vector2.zero;
-			if (EdgePan && Application.isFocused && Screen.width > 0)
+			// Only a mouse pans at the edge: a finger lifted near the edge leaves its last position behind, which would pan forever.
+			if (EdgePan && Application.isFocused && Screen.width > 0 && input.Scheme == InputScheme.KeyboardMouse)
 			{
 				var pointer = input.UI.Point.ReadValue<Vector2>();
 				// (0, 0) is what an unmoved mouse reports before the first movement, so it is not "at the edge".
