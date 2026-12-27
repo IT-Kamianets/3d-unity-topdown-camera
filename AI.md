@@ -3,7 +3,7 @@
 `com.itkamianets.3d-unity-topdown-camera` is a small overhead camera for strategy and tower-defense games on the IT-Kamianets 3D Engine: pan, zoom,
 map bounds and screen-to-ground. It is not a strategy constructor. It depends on `3d-unity-input`
 (`com.itkamianets.3d-unity-input`, declared in `package.json`). Namespace and assembly `ITKamianets.Engine.TopDown`
-(Runtime only; the asmdef references `ITKamianets.Engine.Input` and `Unity.InputSystem`). Unity 6000.6. Version
+(Runtime only; the asmdef references `ITKamianets.Engine.Input` and `Unity.InputSystem`). Unity 6000.7. Version
 in `package.json`.
 
 ## Public API by file
@@ -39,7 +39,7 @@ in `package.json`.
 
 CI does not run Unity (no license): C# is not compiled and `Tests/` do not run there. CI checks the changeset,
 `package.json`, the `.meta` pairs and the release step. Compile and run the Test Runner (EditMode and PlayMode)
-in Unity 6000.6 before opening a pull request and say so in it.
+in Unity 6000.7 before opening a pull request and say so in it.
 
 ## Releasing
 
